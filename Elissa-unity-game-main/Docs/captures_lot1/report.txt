@@ -1,0 +1,8 @@
+40,0s phase Transmission
+40,0s phase Decoupe
+40,1s phase Trace
+40,1s phase ZoomOut
+40,1s phase Remplissage
+40,1s phase Fini
+41,1s SceneComplete
+avgFPS 60,0 minFPS(1s) 60,0 res 1600x900 gpu Intel(R) Iris(R) Xe Graphics
