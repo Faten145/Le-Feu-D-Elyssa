@@ -1,0 +1,6 @@
+Assets/lan.obj filter=lfs diff=lfs merge=lfs -text
+Assets/sand/Mossy_Embankment_tjulaamfa_Raw.fbx filter=lfs diff=lfs merge=lfs -text
+Assets/sand/Mossy_Embankment_tjulaamfa_Raw_8K_Normal.jpg filter=lfs diff=lfs merge=lfs -text
+Assets/Stylized[[:space:]]Plants[[:space:]]Kit/Render[[:space:]]Pipeline/Stylized[[:space:]]Plants[[:space:]]Kit[[:space:]](HDRP).unitypackage filter=lfs diff=lfs merge=lfs -text
+Assets/Stylized[[:space:]]Plants[[:space:]]Kit/Render[[:space:]]Pipeline/Stylized[[:space:]]Plants[[:space:]]Kit[[:space:]](URP).unitypackage filter=lfs diff=lfs merge=lfs -text
+Assets/Stylized[[:space:]]Plants[[:space:]]Kit/Scenes/scene.unity filter=lfs diff=lfs merge=lfs -text
